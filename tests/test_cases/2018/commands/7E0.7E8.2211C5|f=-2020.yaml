@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2211C5|f=-2020
+test_cases:
+- expected_values:
+    OCTAVIA_OIL_MIN: -1.12
+  response: 7E8056211C5FEE8
+- expected_values:
+    OCTAVIA_OIL_MIN: -1.04
+  response: 7E8056211C5FEFC
