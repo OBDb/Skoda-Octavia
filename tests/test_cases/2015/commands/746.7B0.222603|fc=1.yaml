@@ -1,5 +1,11 @@
 command_id: 746.7B0.222603|fc=1
 test_cases:
 - expected_values:
+    OCTAVIA_CLIMATE_A_C_COMP_SPD: 800
+  response: 7B00462260308
+- expected_values:
     OCTAVIA_CLIMATE_A_C_COMP_SPD: 1200
   response: 7B0046226030C
+- expected_values:
+    OCTAVIA_CLIMATE_A_C_COMP_SPD: 2700
+  response: 7B0046226031B

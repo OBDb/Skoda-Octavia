@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     OCTAVIA_BAT_SOC: 63
   response: 77A04622A0C3F
+- expected_values:
+    OCTAVIA_BAT_SOC: 64
+  response: 77A04622A0C40
+- expected_values:
+    OCTAVIA_BAT_SOC: 67
+  response: 77A04622A0C43
