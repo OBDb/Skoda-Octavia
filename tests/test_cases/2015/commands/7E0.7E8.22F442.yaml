@@ -1,6 +1,15 @@
 command_id: 7E0.7E8.22F442
 test_cases:
 - expected_values:
+    OCTAVIA_VPWR: 13.808
+  response: 7E80562F44235F0
+- expected_values:
+    OCTAVIA_VPWR: 14.257
+  response: 7E80562F44237B1
+- expected_values:
+    OCTAVIA_VPWR: 14.375
+  response: 7E80562F4423827
+- expected_values:
     OCTAVIA_VPWR: 14.394
   response: 7E80562F442383A
 - expected_values:

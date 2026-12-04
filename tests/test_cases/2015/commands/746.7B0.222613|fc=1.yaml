@@ -1,5 +1,23 @@
 command_id: 746.7B0.222613|fc=1
 test_cases:
 - expected_values:
+    OCTAVIA_CABIN_T: 33.9
+  response: 7B0056226130153
+- expected_values:
+    OCTAVIA_CABIN_T: 34.1
+  response: 7B0056226130155
+- expected_values:
+    OCTAVIA_CABIN_T: 34.3
+  response: 7B0056226130157
+- expected_values:
+    OCTAVIA_CABIN_T: 34.6
+  response: 7B005622613015A
+- expected_values:
+    OCTAVIA_CABIN_T: 34.9
+  response: 7B005622613015D
+- expected_values:
+    OCTAVIA_CABIN_T: 35.3
+  response: 7B0056226130161
+- expected_values:
     OCTAVIA_CABIN_T: 36
   response: 7B0056226130168

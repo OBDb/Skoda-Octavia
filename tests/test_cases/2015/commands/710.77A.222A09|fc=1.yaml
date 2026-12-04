@@ -1,5 +1,23 @@
 command_id: 710.77A.222A09|fc=1
 test_cases:
 - expected_values:
+    OCTAVIA_BAT_I: 2.146
+  response: 77A07622A0900000862
+- expected_values:
+    OCTAVIA_BAT_I: 2.19
+  response: 77A07622A090000088E
+- expected_values:
+    OCTAVIA_BAT_I: 2.207
+  response: 77A07622A090000089F
+- expected_values:
+    OCTAVIA_BAT_I: 2.465
+  response: 77A07622A09000009A1
+- expected_values:
+    OCTAVIA_BAT_I: 2.483
+  response: 77A07622A09000009B3
+- expected_values:
+    OCTAVIA_BAT_I: 3.118
+  response: 77A07622A0900000C2E
+- expected_values:
     OCTAVIA_BAT_I: 4.899
   response: 77A07622A0900001323

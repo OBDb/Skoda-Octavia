@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     OCTAVIA_USE_BAT_CHG: 38
   response: 77A04622A0F26
+- expected_values:
+    OCTAVIA_USE_BAT_CHG: 41
+  response: 77A04622A0F29
