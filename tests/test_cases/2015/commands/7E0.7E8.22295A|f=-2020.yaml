@@ -6,3 +6,9 @@ test_cases:
 - expected_values:
     OCTAVIA_ODO: 142773
   response: 7E80662295A022DB5
+- expected_values:
+    OCTAVIA_ODO: 142775
+  response: 7E80662295A022DB7
+- expected_values:
+    OCTAVIA_ODO: 142776
+  response: 7E80662295A022DB8

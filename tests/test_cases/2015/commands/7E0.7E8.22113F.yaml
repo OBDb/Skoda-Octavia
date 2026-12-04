@@ -1,6 +1,9 @@
 command_id: 7E0.7E8.22113F
 test_cases:
 - expected_values:
+    OCTAVIA_FUEL_CONS: 16.8
+  response: 7E80562113F0690
+- expected_values:
     OCTAVIA_FUEL_CONS: 16.81
   response: 7E80562113F0691
 - expected_values:
@@ -9,3 +12,6 @@ test_cases:
 - expected_values:
     OCTAVIA_FUEL_CONS: 16.83
   response: 7E80562113F0693
+- expected_values:
+    OCTAVIA_FUEL_CONS: 16.88
+  response: 7E80562113F0698

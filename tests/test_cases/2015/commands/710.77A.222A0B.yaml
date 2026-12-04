@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     OCTAVIA_BAT_T: 26
   response: 77A04622A0B42
+- expected_values:
+    OCTAVIA_BAT_T: 31
+  response: 77A04622A0B47
