@@ -1,8 +1,14 @@
 command_id: 746.7B0.222605|fc=1
 test_cases:
 - expected_values:
+    OCTAVIA_CLIMATE_REFRIG_P: 7.8
+  response: 7B00462260527
+- expected_values:
     OCTAVIA_CLIMATE_REFRIG_P: 8.8
   response: 7B0046226052C
+- expected_values:
+    OCTAVIA_CLIMATE_REFRIG_P: 9
+  response: 7B0046226052D
 - expected_values:
     OCTAVIA_CLIMATE_REFRIG_P: 9.2
   response: 7B0046226052E
@@ -18,3 +24,6 @@ test_cases:
 - expected_values:
     OCTAVIA_CLIMATE_REFRIG_P: 10.6
   response: 7B00462260535
+- expected_values:
+    OCTAVIA_CLIMATE_REFRIG_P: 10.8
+  response: 7B00462260536

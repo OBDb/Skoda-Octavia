@@ -4,11 +4,5 @@ test_cases:
     OCTAVIA_VSS: 0
   response: 7E80462F40D00
 - expected_values:
-    OCTAVIA_VSS: 8
-  response: 7E80462F40D08
-- expected_values:
-    OCTAVIA_VSS: 35
-  response: 7E80462F40D23
-- expected_values:
     OCTAVIA_VSS: 36
   response: 7E80462F40D24

@@ -1,23 +1,8 @@
 command_id: 746.7B0.22260C|fc=1
 test_cases:
 - expected_values:
-    OCTAVIA_CLIMATE_FR_L_DEFL_T: 26.973
-  response: 7B00462260C51
-- expected_values:
-    OCTAVIA_CLIMATE_FR_L_DEFL_T: 28.971
-  response: 7B00462260C57
-- expected_values:
-    OCTAVIA_CLIMATE_FR_L_DEFL_T: 29.97
-  response: 7B00462260C5A
-- expected_values:
-    OCTAVIA_CLIMATE_FR_L_DEFL_T: 30.636
-  response: 7B00462260C5C
-- expected_values:
-    OCTAVIA_CLIMATE_FR_L_DEFL_T: 31.302
-  response: 7B00462260C5E
-- expected_values:
-    OCTAVIA_CLIMATE_FR_L_DEFL_T: 32.301
-  response: 7B00462260C61
+    OCTAVIA_CLIMATE_FR_L_DEFL_T: 16.983
+  response: 7B00462260C33
 - expected_values:
     OCTAVIA_CLIMATE_FR_L_DEFL_T: 34.632
   response: 7B00462260C68

@@ -4,6 +4,12 @@ test_cases:
     OCTAVIA_CLIMATE_RAD_FAN_CMD_DUTY: 0
   response: 7B00462260700
 - expected_values:
+    OCTAVIA_CLIMATE_RAD_FAN_CMD_DUTY: 24
+  response: 7B0046226073C
+- expected_values:
+    OCTAVIA_CLIMATE_RAD_FAN_CMD_DUTY: 26
+  response: 7B00462260741
+- expected_values:
     OCTAVIA_CLIMATE_RAD_FAN_CMD_DUTY: 26.8
   response: 7B00462260743
 - expected_values:
@@ -12,3 +18,6 @@ test_cases:
 - expected_values:
     OCTAVIA_CLIMATE_RAD_FAN_CMD_DUTY: 30.4
   response: 7B0046226074C
+- expected_values:
+    OCTAVIA_CLIMATE_RAD_FAN_CMD_DUTY: 34.4
+  response: 7B00462260756

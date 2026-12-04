@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     OCTAVIA_CLR_DIST: 10321
   response: 7E80562F4312851
+- expected_values:
+    OCTAVIA_CLR_DIST: 10324
+  response: 7E80562F4312854

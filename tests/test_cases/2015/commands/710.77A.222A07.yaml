@@ -1,26 +1,11 @@
 command_id: 710.77A.222A07
 test_cases:
 - expected_values:
-    OCTAVIA_BAT_V_2A07: 14.354
-  response: 77A05622A072872
+    OCTAVIA_BAT_V_2A07: 12.145
+  response: 77A05622A071FD1
 - expected_values:
-    OCTAVIA_BAT_V_2A07: 14.449
-  response: 77A05622A0728D1
+    OCTAVIA_BAT_V_2A07: 12.179
+  response: 77A05622A071FF3
 - expected_values:
-    OCTAVIA_BAT_V_2A07: 14.45
-  response: 77A05622A0728D2
-- expected_values:
-    OCTAVIA_BAT_V_2A07: 14.467
-  response: 77A05622A0728E3
-- expected_values:
-    OCTAVIA_BAT_V_2A07: 14.469
-  response: 77A05622A0728E5
-- expected_values:
-    OCTAVIA_BAT_V_2A07: 14.476
-  response: 77A05622A0728EC
-- expected_values:
-    OCTAVIA_BAT_V_2A07: 14.479
-  response: 77A05622A0728EF
-- expected_values:
-    OCTAVIA_BAT_V_2A07: 14.481
-  response: 77A05622A0728F1
+    OCTAVIA_BAT_V_2A07: 14.27
+  response: 77A05622A07281E

@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     OCTAVIA_HIGH_FUEL_P_CONTROL_DEVIATION: 1401100
   response: 7E80562121F36BB
+- expected_values:
+    OCTAVIA_HIGH_FUEL_P_CONTROL_DEVIATION: 1401200
+  response: 7E80562121F36BC
