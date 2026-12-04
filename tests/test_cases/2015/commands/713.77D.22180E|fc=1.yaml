@@ -1,0 +1,6 @@
+command_id: 713.77D.22180E|fc=1
+test_cases:
+- expected_values:
+    OCTAVIA_BDD_ACTIVE: 0
+    OCTAVIA_BDD_ODO: 142698
+  response: 77D0762180E80022D6A

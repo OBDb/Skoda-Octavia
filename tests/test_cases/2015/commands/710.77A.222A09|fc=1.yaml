@@ -1,0 +1,5 @@
+command_id: 710.77A.222A09|fc=1
+test_cases:
+- expected_values:
+    OCTAVIA_BAT_I: 4.899
+  response: 77A07622A0900001323

@@ -1,0 +1,8 @@
+command_id: 746.7B0.2227C4|fc=1
+test_cases:
+- expected_values:
+    OCTAVIA_HVAC_INSIDE_HUM: 30.5
+    OCTAVIA_WNDSHLD_TEMP: 46.448
+  response: |-
+    7B010086227C494F1C2
+    7B0217C3DAAAAAAAAAA
