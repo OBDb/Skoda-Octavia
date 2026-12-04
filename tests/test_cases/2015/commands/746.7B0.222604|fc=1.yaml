@@ -1,0 +1,5 @@
+command_id: 746.7B0.222604|fc=1
+test_cases:
+- expected_values:
+    OCTAVIA_CLIMATE_A_C_COMP_LOAD: 7.8
+  response: 7B0046226044E

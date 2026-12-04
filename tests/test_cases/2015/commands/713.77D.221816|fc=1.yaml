@@ -1,0 +1,9 @@
+command_id: 713.77D.221816|fc=1
+test_cases:
+- expected_values:
+    OCTAVIA_AIR_GAB_VACUUM_SNS: 0
+    OCTAVIA_BRAKE_P_SNS: 0
+  response: |-
+    77D100E62181600FFF6
+    77D21FFFFFFFFFC28FF
+    77D22FEAAAAAAAAAAAA
