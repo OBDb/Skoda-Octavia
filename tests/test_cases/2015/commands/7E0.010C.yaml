@@ -7,5 +7,5 @@ test_cases:
     RPM: 702.25
   response: 7E804410C0AF9
 - expected_values:
-    RPM: 2088.75
-  response: 7E804410C20A3
+    RPM: 2828.75
+  response: 7E804410C2C33
