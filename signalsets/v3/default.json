@@ -4,6 +4,22 @@
   "signals": [
     {"id": "OCTAVIA_HEATER_FOR_NOZZLES_ACTIVE", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Heater for nozzles active"}
   ]},
+{ "hdr": "70F", "rax": "779", "fcm1": true, "dbg": true, "cmd": {"22": "2B1B"}, "freq": 1,
+  "signals": [
+    {"id": "OCTAVIA_AWD_FL_VSS", "path": "Movement", "fmt": { "len": 16, "max": 6553.5, "div": 10, "unit": "kilometersPerHour" }, "name": "Front left wheel speed (AWD coupling)"}
+  ]},
+{ "hdr": "70F", "rax": "779", "fcm1": true, "dbg": true, "cmd": {"22": "2B1C"}, "freq": 1,
+  "signals": [
+    {"id": "OCTAVIA_AWD_FR_VSS", "path": "Movement", "fmt": { "len": 16, "max": 6553.5, "div": 10, "unit": "kilometersPerHour" }, "name": "Front right wheel speed (AWD coupling)"}
+  ]},
+{ "hdr": "70F", "rax": "779", "fcm1": true, "dbg": true, "cmd": {"22": "2B1D"}, "freq": 1,
+  "signals": [
+    {"id": "OCTAVIA_AWD_RL_VSS", "path": "Movement", "fmt": { "len": 16, "max": 6553.5, "div": 10, "unit": "kilometersPerHour" }, "name": "Rear left wheel speed (AWD coupling)"}
+  ]},
+{ "hdr": "70F", "rax": "779", "fcm1": true, "dbg": true, "cmd": {"22": "2B1E"}, "freq": 1,
+  "signals": [
+    {"id": "OCTAVIA_AWD_RR_VSS", "path": "Movement", "fmt": { "len": 16, "max": 6553.5, "div": 10, "unit": "kilometersPerHour" }, "name": "Rear right wheel speed (AWD coupling)"}
+  ]},
 { "hdr": "710", "rax": "77A", "cmd": {"22": "2A07"}, "freq": 5, "dbgfilter": { "to": 2014, "years": [2016, 2017], "from": 2019 },
   "signals": [
     {"id": "OCTAVIA_BAT_V_2A07", "path": "Battery", "fmt": { "len": 16, "max": 69.535, "min": 4, "div": 1000, "add": 4, "unit": "volts" }, "name": "Battery voltage"}
@@ -125,6 +141,22 @@
   "signals": [
     {"id": "OCTAVIA_DASH_AMBIENT_AIR_T", "path": "Engine", "fmt": { "len": 8, "max": 77.5, "min": -50, "div": 2, "add": -50, "unit": "celsius" }, "name": "Ambient air temperature"}
   ]},
+{ "hdr": "714", "rax": "77E", "fcm1": true, "dbg": true, "cmd": {"22": "202F"}, "freq": 30,
+  "signals": [
+    {"id": "OCTAVIA_DASH_EOT", "path": "Engine", "fmt": { "len": 8, "max": 197, "min": -58, "add": -58, "unit": "celsius" }, "name": "Engine oil temperature"}
+  ]},
+{ "hdr": "714", "rax": "77E", "fcm1": true, "dbg": true, "cmd": {"22": "2203"}, "freq": 30,
+  "signals": [
+    {"id": "OCTAVIA_DASH_ODO", "path": "Trips", "fmt": { "len": 24, "max": 16777215, "unit": "kilometers" }, "name": "Odometer, cluster", "suggestedMetric": "odometer"}
+  ]},
+{ "hdr": "714", "rax": "77E", "fcm1": true, "dbg": true, "cmd": {"22": "2243"}, "freq": 300,
+  "signals": [
+    {"id": "OCTAVIA_SRV_OIL_DIST_SINCE", "path": "Trips", "fmt": { "len": 24, "max": 16777215, "unit": "kilometers" }, "name": "Oil change service: distance since last service"}
+  ]},
+{ "hdr": "714", "rax": "77E", "fcm1": true, "dbg": true, "cmd": {"22": "2244"}, "freq": 300,
+  "signals": [
+    {"id": "OCTAVIA_SRV_OIL_DAYS_SINCE", "path": "Trips", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Oil change service: days since last service"}
+  ]},
 { "hdr": "714", "rax": "77E", "fcm1": true, "cmd": {"22": "224B"}, "freq": 300, "dbgfilter": { "to": 2014, "from": 2016 },
   "signals": [
     {"id": "OCTAVIA_DASH_OIL_THERMAL_WEAR", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "kilometers" }, "name": "Oil thermal wear"}
@@ -136,6 +168,30 @@
 { "hdr": "714", "rax": "77E", "fcm1": true, "dbg": true, "cmd": {"22": "2299"}, "freq": 30,
   "signals": [
     {"id": "OCTAVIA_DASH_AVG_FUEL_CONS", "path": "Fuel", "fmt": { "len": 16, "max": 6553.5, "div": 10, "unit": "liters" }, "name": "Average fuel consumption"}
+  ]},
+{ "hdr": "714", "rax": "77E", "fcm1": true, "dbg": true, "cmd": {"22": "22A0"}, "freq": 300,
+  "signals": [
+    {"id": "OCTAVIA_SRV_OIL_DIST_INTERVAL", "path": "Trips", "fmt": { "len": 16, "max": 6553500, "mul": 100, "unit": "kilometers" }, "name": "Oil change service: distance interval"}
+  ]},
+{ "hdr": "714", "rax": "77E", "fcm1": true, "dbg": true, "cmd": {"22": "22A1"}, "freq": 300,
+  "signals": [
+    {"id": "OCTAVIA_SRV_OIL_DAYS_INTERVAL", "path": "Trips", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Oil change service: interval in days"}
+  ]},
+{ "hdr": "714", "rax": "77E", "fcm1": true, "dbg": true, "cmd": {"22": "22A4"}, "freq": 300,
+  "signals": [
+    {"id": "OCTAVIA_SRV_INSP_DIST_INTERVAL", "path": "Trips", "fmt": { "len": 16, "max": 6553500, "mul": 100, "unit": "kilometers" }, "name": "Inspection service: distance interval"}
+  ]},
+{ "hdr": "714", "rax": "77E", "fcm1": true, "dbg": true, "cmd": {"22": "22A5"}, "freq": 300,
+  "signals": [
+    {"id": "OCTAVIA_SRV_INSP_DAYS_INTERVAL", "path": "Trips", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Inspection service: interval in days"}
+  ]},
+{ "hdr": "714", "rax": "77E", "fcm1": true, "dbg": true, "cmd": {"22": "22A6"}, "freq": 300,
+  "signals": [
+    {"id": "OCTAVIA_SRV_INSP_DIST_SINCE", "path": "Trips", "fmt": { "len": 16, "max": 6553500, "mul": 100, "unit": "kilometers" }, "name": "Inspection service: distance since last service"}
+  ]},
+{ "hdr": "714", "rax": "77E", "fcm1": true, "dbg": true, "cmd": {"22": "22A7"}, "freq": 300,
+  "signals": [
+    {"id": "OCTAVIA_SRV_INSP_DAYS_SINCE", "path": "Trips", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Inspection service: days since last service"}
   ]},
 { "hdr": "715", "rax": "77F", "fcm1": true, "cmd": {"22": "2353"}, "freq": 3600, "dbgfilter": { "to": 2014, "years": [2016, 2017], "from": 2019 },
   "signals": [
@@ -243,6 +299,22 @@
   "signals": [
     {"id": "OCTAVIA_DPF_SFC_T", "path": "Engine", "fmt": { "len": 16, "max": 6280.4, "min": -273.1, "div": 10, "add": -273.1, "unit": "celsius" }, "name": "Particulate filter surface temperature"}
   ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "100C"}, "freq": 30,
+  "signals": [
+    {"id": "OCTAVIA_FUEL_LVL", "path": "Fuel", "fmt": { "len": 16, "max": 655.35, "div": 100, "unit": "liters" }, "name": "Fuel level", "suggestedMetric": "fuelTankLevel"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "100D"}, "freq": 1,
+  "signals": [
+    {"id": "OCTAVIA_GEAR", "path": "Transmission", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Gear engaged", "suggestedMetric": "gear"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "10F9"}, "freq": 5,
+  "signals": [
+    {"id": "OCTAVIA_DPF_OUT_T", "path": "Engine.DPF", "fmt": { "len": 16, "max": 6280.4, "min": -273.1, "div": 10, "add": -273.1, "unit": "celsius" }, "name": "Diesel particulate filter outlet temperature"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "111A"}, "freq": 1,
+  "signals": [
+    {"id": "OCTAVIA_FUEL_RATE", "path": "Fuel", "fmt": { "len": 16, "max": 327.67, "min": -327.68, "div": 100, "sign": true, "unit": "litersPerHour" }, "name": "Fuel flow rate", "suggestedMetric": "fuelRate"}
+  ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "112C"}, "freq": 5, "dbgfilter": { "to": 2014, "from": 2016 },
   "signals": [
     {"id": "OCTAVIA_ACT", "path": "Engine", "fmt": { "len": 16, "max": 100, "div": 100, "sign": true, "unit": "percent" }, "name": "Turbine actuator 1 bank 1: activation"}
@@ -254,6 +326,14 @@
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "113F"}, "freq": 30, "dbgfilter": { "to": 2014, "from": 2016 },
   "signals": [
     {"id": "OCTAVIA_FUEL_CONS", "path": "Fuel", "fmt": { "len": 16, "max": 655.35, "div": 100, "unit": "liters" }, "name": "Fuel consumption"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "114E"}, "freq": 5,
+  "signals": [
+    {"id": "OCTAVIA_DPF_SOOT_MEAS", "path": "Engine.DPF", "fmt": { "len": 16, "max": 327.67, "min": -327.68, "div": 100, "sign": true, "unit": "unknown" }, "name": "Diesel particulate filter soot mass, measured (g)"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "114F"}, "freq": 5,
+  "signals": [
+    {"id": "OCTAVIA_DPF_SOOT_CALC", "path": "Engine.DPF", "fmt": { "len": 16, "max": 655.35, "div": 100, "unit": "unknown" }, "name": "Diesel particulate filter soot mass, calculated (g)"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1151"}, "freq": 1, "dbgfilter": { "to": 2017, "from": 2019 },
   "signals": [
@@ -267,9 +347,17 @@
   "signals": [
     {"id": "OCTAVIA_DPF_DIST_LAST_REGEN", "path": "Engine.DPF", "fmt": { "len": 32, "max": 4294967, "div": 1000, "unit": "kilometers" }, "name": "Distance since last regeneration"}
   ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "115A"}, "freq": 30,
+  "signals": [
+    {"id": "OCTAVIA_DPF_FUEL_SINCE_REGEN", "path": "Engine.DPF", "fmt": { "len": 16, "max": 327.67, "min": -327.68, "div": 100, "sign": true, "unit": "liters" }, "name": "Fuel used since last regeneration"}
+  ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "115B"}, "freq": 1, "dbgfilter": { "to": 2017, "from": 2019 },
   "signals": [
     {"id": "OCTAVIA_PARTICLE_FLT_FIELD", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Particle filter, field regeneration request status"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "115E"}, "freq": 30,
+  "signals": [
+    {"id": "OCTAVIA_DPF_TIME_SINCE_REGEN", "path": "Engine.DPF", "fmt": { "len": 32, "max": 71582788.25, "div": 60, "unit": "minutes" }, "name": "Engine running time since last regeneration"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1164"}, "freq": 1, "dbgfilter": { "to": 2017, "from": 2019 },
   "signals": [
@@ -278,6 +366,10 @@
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1187"}, "freq": 5, "dbgfilter": { "to": 2014, "from": 2016 },
   "signals": [
     {"id": "OCTAVIA_ACCELERATION", "path": "Movement", "fmt": { "len": 16, "max": 32.767, "min": -32.768, "div": 1000, "sign": true, "unit": "metersPerSecondSquared" }, "name": "Acceleration"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "11B2"}, "freq": 5,
+  "signals": [
+    {"id": "OCTAVIA_DPF_IN_T", "path": "Engine.DPF", "fmt": { "len": 16, "max": 6280.4, "min": -273.1, "div": 10, "add": -273.1, "unit": "celsius" }, "name": "Diesel particulate filter inlet temperature"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "11BA"}, "freq": 10, "filter": { "to": 2020 },
   "signals": [
@@ -299,6 +391,10 @@
   "signals": [
     {"id": "OCTAVIA_BOOST_REGULATOR_FEEDBACK", "path": "Engine", "fmt": { "len": 16, "max": 100, "div": 100, "sign": true, "unit": "percent" }, "name": "Boost regulator feedback"}
   ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "11F6"}, "freq": 300,
+  "signals": [
+    {"id": "OCTAVIA_DPF_SOOT_LIM", "path": "Engine.DPF", "fmt": { "len": 16, "max": 655.35, "div": 100, "unit": "unknown" }, "name": "Diesel particulate filter soot mass regeneration threshold (g)"}
+  ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "121E"}, "freq": 5, "dbgfilter": { "to": 2014, "from": 2016 },
   "signals": [
     {"id": "OCTAVIA_SPEC_VALUE_RAIL_P", "path": "Fuel", "fmt": { "len": 16, "max": 3276700, "min": -3276800, "mul": 100, "sign": true, "unit": "unknown" }, "name": "Fuel pressure regulator valve: specified value rail pressure"}
@@ -306,6 +402,10 @@
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "121F"}, "freq": 5, "dbgfilter": { "to": 2014, "from": 2016 },
   "signals": [
     {"id": "OCTAVIA_HIGH_FUEL_P_CONTROL_DEVIATION", "path": "Fuel", "fmt": { "len": 16, "max": 3276700, "min": -3276800, "mul": 100, "sign": true, "unit": "unknown" }, "name": "High fuel pressure control deviation"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1347"}, "freq": 5,
+  "signals": [
+    {"id": "OCTAVIA_DPF_REGEN_DUR", "path": "Engine.DPF", "fmt": { "len": 32, "max": 715827.8824999999, "div": 6000, "unit": "minutes" }, "name": "Diesel particulate filter regeneration duration"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "146D"}, "freq": 300, "dbgfilter": { "to": 2014, "from": 2016 },
   "signals": [
@@ -330,6 +430,10 @@
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "147A"}, "freq": 300,
   "signals": [
     {"id": "OCTAVIA_INJ_2_RAIL_P_CAL_PT_3_147A", "path": "Engine", "fmt": { "len": 16, "max": 1638.35, "min": -1638.4, "div": 20, "sign": true, "unit": "unknown" }, "name": "Injector 2: rail pressure calibration point 3"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "162D"}, "freq": 30,
+  "signals": [
+    {"id": "OCTAVIA_FUEL_T", "path": "Fuel", "fmt": { "len": 16, "max": 6280.4, "min": -273.1, "div": 10, "add": -273.1, "unit": "celsius" }, "name": "Fuel temperature"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "295A"}, "freq": 30, "filter": { "to": 2020 }, "dbgfilter": { "to": 2014, "from": 2016 },
   "signals": [
