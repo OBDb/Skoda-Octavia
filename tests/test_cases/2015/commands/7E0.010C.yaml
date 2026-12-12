@@ -4,8 +4,8 @@ test_cases:
     RPM: 0
   response: 7E804410C0000
 - expected_values:
-    RPM: 702.25
-  response: 7E804410C0AF9
+    RPM: 2047.5
+  response: 7E804410C1FFE
 - expected_values:
     RPM: 2828.75
   response: 7E804410C2C33
