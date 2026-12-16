@@ -29,3 +29,8 @@ supported_commands_by_ecu:
   - 014A:APP_E
   - 014C:TAC_PCT
   - 014F:MAX_EQ_RAT,MAX_MAP,MAX_O2_CURR,MAX_O2_VOLT
+unsupported_commands_by_ecu:
+  "70E":
+  - 70E.778.221945|fc=1:OCTAVIA_HEATER_FOR_NOZZLES_ACTIVE
+  "7E1":
+  - 7E1.7E9.221001:OCTAVIA_TCM_1001_RAW
