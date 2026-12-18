@@ -1,0 +1,8 @@
+command_id: 714.77E.222243|fc=1
+test_cases:
+- expected_values:
+    OCTAVIA_SRV_OIL_DIST_SINCE: 2419
+  response: '77E06622243000973'
+- expected_values:
+    OCTAVIA_SRV_OIL_DIST_SINCE: 2420
+  response: '77E06622243000974'

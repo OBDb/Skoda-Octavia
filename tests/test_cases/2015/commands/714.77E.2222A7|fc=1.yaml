@@ -1,0 +1,5 @@
+command_id: 714.77E.2222A7|fc=1
+test_cases:
+- expected_values:
+    OCTAVIA_SRV_INSP_DAYS_SINCE: 100
+  response: 77E056222A70064

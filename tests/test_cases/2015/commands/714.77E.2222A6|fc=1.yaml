@@ -1,0 +1,5 @@
+command_id: 714.77E.2222A6|fc=1
+test_cases:
+- expected_values:
+    OCTAVIA_SRV_INSP_DIST_SINCE: 2400
+  response: 77E056222A60018

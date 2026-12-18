@@ -1,0 +1,23 @@
+command_id: 714.77E.22202F|fc=1
+test_cases:
+- expected_values:
+    OCTAVIA_DASH_EOT: 78
+  response: 77E0462202F88
+- expected_values:
+    OCTAVIA_DASH_EOT: 80
+  response: 77E0462202F8A
+- expected_values:
+    OCTAVIA_DASH_EOT: 83
+  response: 77E0462202F8D
+- expected_values:
+    OCTAVIA_DASH_EOT: 84
+  response: 77E0462202F8E
+- expected_values:
+    OCTAVIA_DASH_EOT: 85
+  response: 77E0462202F8F
+- expected_values:
+    OCTAVIA_DASH_EOT: 87
+  response: 77E0462202F91
+- expected_values:
+    OCTAVIA_DASH_EOT: 89
+  response: 77E0462202F93
