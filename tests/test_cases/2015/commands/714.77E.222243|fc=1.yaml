@@ -6,3 +6,15 @@ test_cases:
 - expected_values:
     OCTAVIA_SRV_OIL_DIST_SINCE: 2420
   response: '77E06622243000974'
+- expected_values:
+    OCTAVIA_SRV_OIL_DIST_SINCE: 2423
+  response: '77E06622243000977'
+- expected_values:
+    OCTAVIA_SRV_OIL_DIST_SINCE: 2424
+  response: '77E06622243000978'
+- expected_values:
+    OCTAVIA_SRV_OIL_DIST_SINCE: 2425
+  response: '77E06622243000979'
+- expected_values:
+    OCTAVIA_SRV_OIL_DIST_SINCE: 2426
+  response: 77E0662224300097A
