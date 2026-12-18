@@ -1,0 +1,5 @@
+command_id: 714.77E.2222A1|fc=1
+test_cases:
+- expected_values:
+    OCTAVIA_SRV_OIL_DAYS_INTERVAL: 365
+  response: 77E056222A1016D

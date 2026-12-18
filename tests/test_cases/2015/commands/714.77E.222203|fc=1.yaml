@@ -1,0 +1,8 @@
+command_id: 714.77E.222203|fc=1
+test_cases:
+- expected_values:
+    OCTAVIA_DASH_ODO: 143044
+  response: 77E06622203022EC4
+- expected_values:
+    OCTAVIA_DASH_ODO: 143045
+  response: 77E06622203022EC5
