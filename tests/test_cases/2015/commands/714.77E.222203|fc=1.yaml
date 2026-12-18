@@ -6,3 +6,15 @@ test_cases:
 - expected_values:
     OCTAVIA_DASH_ODO: 143045
   response: 77E06622203022EC5
+- expected_values:
+    OCTAVIA_DASH_ODO: 143048
+  response: 77E06622203022EC8
+- expected_values:
+    OCTAVIA_DASH_ODO: 143049
+  response: 77E06622203022EC9
+- expected_values:
+    OCTAVIA_DASH_ODO: 143050
+  response: 77E06622203022ECA
+- expected_values:
+    OCTAVIA_DASH_ODO: 143051
+  response: 77E06622203022ECB

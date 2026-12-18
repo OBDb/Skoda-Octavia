@@ -1,6 +1,9 @@
 command_id: 7E0.0105
 test_cases:
 - expected_values:
+    ECT: 92
+  response: '7E8 03 41 05 84 '
+- expected_values:
     ECT: 45
   response: '7E803410555'
 - expected_values:
