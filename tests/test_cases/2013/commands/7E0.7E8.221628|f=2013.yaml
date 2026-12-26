@@ -1,0 +1,12 @@
+# Synthetic decoder checks for the 2013 CLHA profile.
+command_id: 7E0.7E8.221628|f=2013
+test_cases:
+- expected_values:
+    OCTAVIA_CLHA_INTAKE_AIR_T: -10
+  response: '7E8056216280A47'
+- expected_values:
+    OCTAVIA_CLHA_INTAKE_AIR_T: 0
+  response: '7E8056216280AAB'
+- expected_values:
+    OCTAVIA_CLHA_INTAKE_AIR_T: 25.5
+  response: '7E8056216280BAA'
