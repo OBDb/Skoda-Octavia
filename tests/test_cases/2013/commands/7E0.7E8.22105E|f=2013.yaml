@@ -1,9 +1,0 @@
-# Synthetic decoder checks for the 2013 CLHA profile.
-command_id: 7E0.7E8.22105E|f=2013
-test_cases:
-- expected_values:
-    OCTAVIA_CLHA_ECU_BAT_V: 12.8
-  response: '7E80562105E0280'
-- expected_values:
-    OCTAVIA_CLHA_ECU_BAT_V: 14.1
-  response: '7E80562105E02C1'

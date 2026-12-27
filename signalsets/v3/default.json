@@ -307,17 +307,17 @@
   "signals": [
     {"id": "OCTAVIA_GEAR", "path": "Transmission", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Gear engaged", "suggestedMetric": "gear"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "105E"}, "freq": 5, "filter": { "years": [2013] },
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "105E"}, "freq": 5, "filter": { "from": 2013, "to": 2019 },
   "signals": [
-    {"id": "OCTAVIA_CLHA_ECU_BAT_V", "path": "Battery", "fmt": { "len": 16, "max": 1310.7, "div": 50, "unit": "volts" }, "name": "Battery voltage reported by engine ECU", "description": "Experimental for the 2013 1.6 TDI CLHA."}
+    {"id": "OCTAVIA_ECM_BAT_V", "path": "Battery", "fmt": { "len": 16, "max": 1310.7, "div": 50, "unit": "volts" }, "name": "Battery voltage, engine computer", "suggestedMetric": "starterBatteryVoltage"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "10F9"}, "freq": 5,
   "signals": [
     {"id": "OCTAVIA_DPF_OUT_T", "path": "Engine.DPF", "fmt": { "len": 16, "max": 6280, "min": -273.1, "div": 10, "add": -273.1, "unit": "celsius" }, "name": "Diesel particulate filter outlet temperature"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1116"}, "freq": 5, "filter": { "years": [2013] },
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1116"}, "freq": 1, "filter": { "from": 2013, "to": 2019 },
   "signals": [
-    {"id": "OCTAVIA_CLHA_FAN_1_PCT", "path": "Engine", "fmt": { "len": 16, "max": 655.35, "div": 100, "nullmax": 100.01, "unit": "percent" }, "name": "Radiator fan 1 level", "description": "Experimental for the 2013 1.6 TDI CLHA."}
+    {"id": "OCTAVIA_COOL_FAN_1_DUTY", "path": "Engine", "fmt": { "len": 16, "max": 655.35, "div": 100, "nullmax": 100.01, "unit": "percent" }, "name": "Coolant fan 1 duty cycle"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "111A"}, "freq": 1,
   "signals": [
@@ -439,29 +439,29 @@
   "signals": [
     {"id": "OCTAVIA_INJ_2_RAIL_P_CAL_PT_3_147A", "path": "Engine", "fmt": { "len": 16, "max": 1638.35, "min": -1638.4, "div": 20, "sign": true, "unit": "unknown" }, "name": "Injector 2: rail pressure calibration point 3"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1628"}, "freq": 5, "filter": { "years": [2013] },
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1628"}, "freq": 5, "filter": { "from": 2013, "to": 2019 },
   "signals": [
-    {"id": "OCTAVIA_CLHA_INTAKE_AIR_T", "path": "Engine", "fmt": { "len": 16, "max": 6280.4, "min": -273.1, "div": 10, "add": -273.1, "unit": "celsius" }, "name": "Intake air temperature", "description": "Experimental for the 2013 1.6 TDI CLHA."}
+    {"id": "OCTAVIA_CHARGE_AIR_T", "path": "Engine", "fmt": { "len": 16, "max": 6280.4, "min": -273.1, "div": 10, "add": -273.1, "unit": "celsius" }, "name": "Charge air temperature after intercooler"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "162D"}, "freq": 5,
   "signals": [
     {"id": "OCTAVIA_FUEL_T", "path": "Fuel", "fmt": { "len": 16, "max": 6280, "min": -273.1, "div": 10, "add": -273.1, "unit": "celsius" }, "name": "Fuel temperature"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "163A"}, "freq": 5, "filter": { "years": [2013] },
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "163A"}, "freq": 1, "filter": { "from": 2013, "to": 2019 },
   "signals": [
-    {"id": "OCTAVIA_CLHA_MAIN_INJ_QTY", "path": "Fuel", "fmt": { "len": 16, "max": 655.35, "div": 100, "unit": "unknown" }, "name": "Main injection quantity", "description": "Experimental for the 2013 1.6 TDI CLHA. Reported in mg."}
+    {"id": "OCTAVIA_INJ_MAIN_QTY", "path": "Fuel", "fmt": { "len": 16, "max": 655.35, "div": 100, "unit": "unknown" }, "name": "Main injection quantity, milligrams"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "163B"}, "freq": 5, "filter": { "years": [2013] },
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "163B"}, "freq": 1, "filter": { "from": 2013, "to": 2019 },
   "signals": [
-    {"id": "OCTAVIA_CLHA_POST_INJ_2_QTY", "path": "Fuel", "fmt": { "len": 16, "max": 655.35, "div": 100, "unit": "unknown" }, "name": "Post-injection 2 quantity", "description": "Experimental for the 2013 1.6 TDI CLHA. Reported in mg."}
+    {"id": "OCTAVIA_INJ_POST_2_QTY", "path": "Fuel", "fmt": { "len": 16, "max": 655.35, "div": 100, "unit": "unknown" }, "name": "Post-injection 2 quantity, milligrams"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "167D"}, "freq": 5, "filter": { "years": [2013] },
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "167D"}, "freq": 1, "filter": { "from": 2013, "to": 2019 },
   "signals": [
-    {"id": "OCTAVIA_CLHA_POST_INJ_3_QTY", "path": "Fuel", "fmt": { "len": 16, "max": 655.35, "div": 100, "unit": "unknown" }, "name": "Post-injection 3 quantity", "description": "Experimental for the 2013 1.6 TDI CLHA. Reported in mg."}
+    {"id": "OCTAVIA_INJ_POST_3_QTY", "path": "Fuel", "fmt": { "len": 16, "max": 655.35, "div": 100, "unit": "unknown" }, "name": "Post-injection 3 quantity, milligrams"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "181A"}, "freq": 2, "filter": { "years": [2013] },
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "181A"}, "freq": 1, "filter": { "from": 2013, "to": 2019 },
   "signals": [
-    {"id": "OCTAVIA_CLHA_BOOST_P_1BAR", "path": "Engine", "fmt": { "len": 16, "max": 15.38375, "min": -1, "div": 4000, "add": -1, "unit": "bars" }, "name": "Boost pressure relative to 1 bar", "description": "Experimental for the 2013 1.6 TDI CLHA. Uses a fixed 1 bar reference regardless of local atmospheric pressure."}
+    {"id": "OCTAVIA_CHARGE_P", "path": "Engine", "fmt": { "len": 16, "max": 1638.375, "div": 40, "unit": "kilopascal" }, "name": "Charge air pressure, absolute"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "295A"}, "freq": 30, "filter": { "to": 2020 }, "dbgfilter": { "to": 2014, "from": 2016 },
   "signals": [

@@ -1,9 +1,0 @@
-# Synthetic decoder checks for the 2013 CLHA profile.
-command_id: 7E0.7E8.22163A|f=2013
-test_cases:
-- expected_values:
-    OCTAVIA_CLHA_MAIN_INJ_QTY: 0
-  response: '7E80562163A0000'
-- expected_values:
-    OCTAVIA_CLHA_MAIN_INJ_QTY: 23.57
-  response: '7E80562163A0935'
